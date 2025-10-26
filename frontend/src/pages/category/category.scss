@@ -1,0 +1,32 @@
+@import "src/styles/_variables";
+@import "src/styles/_mixins";
+
+.category {
+  min-height: calc(100vh - 130px);
+  padding: 20px;
+}
+
+.category-title {
+  margin-bottom: 15px;
+  color: $highlight-color;
+  padding-bottom: 5px;
+  //border-bottom: 2px solid $highlight-color;
+  font-size: 30px;
+  width: max-content;
+}
+
+.category-not-found {
+  font-size: 30px;
+  margin: 20px 0;
+  color: $font-color;
+}
+
+.category-not-found span {
+  color: $highlight-color;
+}
+
+.category-not-found-link {
+  font-size: 21px;
+  text-decoration: underline;
+  font-weight: 500;
+}

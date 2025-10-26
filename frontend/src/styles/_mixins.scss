@@ -1,0 +1,22 @@
+@mixin flexbox($display:flex, $align-items:center, $justify-content:space-between) {
+    display: $display;
+    align-items: $align-items;
+    justify-content: $justify-content;
+  }
+  
+  /*
+  @mixin button-styles() {
+    font-size: 20px;
+    background-color: #F4F2EE;
+    color: #181B27;
+    border-radius: 10px;
+    padding: 5px 10px;
+    border: 0;
+  }
+  
+  @mixin hover-effect() {
+    &:hover {
+      @content;
+    }
+  }
+  */

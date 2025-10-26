@@ -1,0 +1,16 @@
+@use "./styles/gardevoir";
+@import "./styles/variables";
+@import "./styles/general";
+@import "./styles/mixins";
+
+
+/* Some Global Classes For icons */
+.bi-pencil-square {
+  color: gray;
+  margin-right: 15px;
+}
+
+.bi-trash-fill {
+  color: gray;
+}
+

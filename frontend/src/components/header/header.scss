@@ -1,0 +1,195 @@
+@import "src/styles/_variables";
+@import "src/styles/_mixins";
+
+.header {
+  @include flexbox(flex, center, space-between);
+  height: 80px;
+  padding: 0 30px;
+  background-color: white; //$off-white;//$primary-color;
+  position: relative;
+  z-index: 99;
+  //border-bottom: 2px solid $off-white;
+}
+
+//header left
+
+.header-left {
+  @include flexbox(flex, center);
+}
+
+.logo {
+  max-width: 80px;
+}
+
+.burger-menu {
+  display: none;
+}
+.burger-menu i {
+  font-size: 60px;
+  color: $secondary-color;
+  cursor: pointer;
+}
+
+//navbar
+
+.nav-links {
+  @include flexbox(flex, center);
+  list-style: none;
+  padding: 5px;
+}
+
+.nav-link {
+  margin: 0 15px;
+  font-size: 20px;
+  font-weight: 500;
+  color: $font-color;
+  background-color: white; //$off-white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.nav-links :hover {
+  background-color: #e36065;
+}
+
+.nav-link:hover {
+  color: $off-white;
+}
+
+//header right
+.header-right {
+  display: flex; //pour que se connecter et s'inscrire soient dans la meme ligne
+  padding: 5px;
+}
+
+.header-right-link {
+  font-size: 200px;
+  margin: 0 5px;
+  font-size: 20px;
+  background-color: $off-white;
+  color: $font-color;
+  border-radius: 10px;
+  padding: 5px 10px;
+  border: 0;
+}
+
+.header-right-link i {
+  margin-right: 5px;
+}
+
+.header-right :hover {
+  color: $highlight-color//$off-white;
+  //background-color: $highlight-color;
+}
+
+///////////////
+.header-right-user-info {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.header-right-username {
+  font-size: 21px;
+  font-weight: 500;
+  color: $font-color;
+  margin-right: 10px;
+  text-transform: capitalize;
+  cursor: pointer;
+  //&:hover {background-color: none;}
+}
+
+.header-right-user-photo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.header-right-dropdown {
+  position: absolute;
+  right: 50%;
+  top: 100%;
+  background-color: $off-white;
+  border: 1px solid $off-white;
+  border-radius: 5px;
+  padding: 5px;
+  width: 150px;
+  text-align: left;
+  font-size: 18px;
+  //&:hover {background-color: white;}
+}
+.header-right-dropdown i {
+  color: $font-color;
+}
+.header-right-dropdown span {
+  color: $font-color;
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.header-dropdown-item {
+  color: $font-color;
+  font-weight: 500;
+  font-size: 18px;
+  margin-top: 15px;
+  cursor: pointer;
+  display: flex;
+}
+
+//Media Queries
+@media (max-width: 990px) {
+  .header-left {
+    flex-direction: row-reverse;
+  }
+
+  .burger-menu {
+    display: block;
+    margin-right: 10px;
+  }
+
+  .navbar {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    background-color: white; //$primary-color;
+    transition: all 0.5s ease-in-out;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-star;
+    justify-content: center;
+    padding-left: 30px;
+  }
+
+  .nav-link {
+    margin: 0;
+    margin-bottom: 15px;
+    background-color: $off-white;
+  }
+}
+
+@media (max-width: 520px) {
+  .header {
+    padding: 0 5px;
+  }
+
+  .header-right-link {
+    font-size: 15px;
+    padding: 5px 8px;
+  }
+
+  .logo {
+    max-width: 64px;
+  }
+  .burger-menu i {
+    font-size: 48px;
+  }
+
+  .header-right{
+    padding:0;
+  }
+}

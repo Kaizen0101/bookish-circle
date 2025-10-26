@@ -1,0 +1,35 @@
+@import "src/styles/_variables";
+@import "src/styles/_mixins";
+
+.error {
+  width: 100%;
+  height: calc(100vh - 130px);
+  flex-direction: column;
+  @include flexbox(flex, center, center);
+}
+
+.error-title {
+  font-size: 90px;
+  font-weight: bold;
+  color: $highlight-color;
+}
+
+.error-text {
+  font-size: 35px;
+  margin-bottom: 30px;
+  color: $font-color;
+}
+
+.error-link {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 5px 10px;
+  display: block;
+  color: white;
+  border-radius: 7px;
+  background-color: $font-color;
+}
+
+.error-link:hover {
+  background-color: #ffb400;
+}

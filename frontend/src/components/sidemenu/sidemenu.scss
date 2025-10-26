@@ -1,0 +1,61 @@
+@import "src/styles/_variables";
+@import "src/styles/_mixins";
+
+.sidemenu {
+  flex: 3;
+  margin-left: 20px;
+}
+
+.sidemenu-title {
+  font-family: "Roboto Serif", serif;
+
+  color: $highlight-color;
+  text-align: center;
+  padding: 5px;
+  font-size: 24px;
+  border-top: 1px solid $highlight-color;
+  border-bottom: 1px solid $highlight-color;
+}
+
+.sidemenu-links {
+  padding: 10px;
+}
+
+.sidemenu-link {
+  font-family: "Roboto Serif", serif;
+  margin: 25px 0;
+  font-size: 25px;
+  font-weight: 500;
+  color: $font-color;
+  cursor: pointer;
+  text-align: center;
+  padding: 5px;
+  position: relative;
+  text-transform: capitalize;
+  display: block;
+  border-radius: 10px;
+  font-weight: bolder;
+}
+
+.sidemenu-link:hover {
+  background-color: $highlight-color;
+  color: $off-white;
+}
+
+/* Media Queries */
+@media (max-width: 990px) {
+  .sidemenu {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .sidemenu-link::after {
+    left: 30px;
+  }
+}
+
+@media (max-width: 520px) {
+  .sidemenu-link::after {
+    left: 20px;
+  }
+}
